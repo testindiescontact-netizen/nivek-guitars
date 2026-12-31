@@ -1,0 +1,67 @@
+{
+  "accueil": {
+    "petit_titre": "Guitare • Metal • Tests",
+    "texte": "Guitariste français. Tests de matos, covers metal et scène. Endossé par **Fulton Guitares** — guitare signature."
+  },
+
+  "bandeau_defilant": ["Metal", "Tests de matos", "Covers", "Fulton × NVK", "Live", "Riffs"],
+
+  "videos": {
+    "titre": "Tests & covers",
+    "description": "Matos, riffs et covers metal. Clique pour regarder sans quitter la page.",
+    "liste": [
+      { "lien": "https://www.youtube.com/watch?v=SPgdv3j2cY0", "titre": "Henry's Snake ST-1", "tag": "Test", "texte": "Une relic pour le metal. Test complet." },
+      { "lien": "https://www.youtube.com/watch?v=fOo7sdUAdNs", "titre": "Ibanez MTM2", "tag": "Test", "texte": "La légendaire Mick Thomson — testée." },
+      { "lien": "https://www.youtube.com/watch?v=7zDkmj5fSLE", "titre": "President — Doom Loop", "tag": "Cover", "texte": "Cover + tabs. Metal et riffs." }
+    ]
+  },
+
+  "a_propos": {
+    "photo": "photo-nivek.jpg",
+    "legende_photo": "EICH — LIVE",
+    "titre": "Passion, énergie et son qui claque.",
+    "paragraphes": [
+      "Je suis **Eich**, alias Nivek Guitar. Guitariste français, metal, tests de matos et scène.",
+      "Endossé par **Fulton Guitares**, avec ma propre guitare signature. Guitares d'usine, artisanales, covers et riffs — sur YouTube, TikTok, Instagram et en live."
+    ],
+    "chiffres": [
+      { "gros": "Metal", "petit": "Style" },
+      { "gros": "Fulton", "petit": "Endorsement" },
+      { "gros": "NVK", "petit": "Signature" }
+    ]
+  },
+
+  "fulton": {
+    "description": "Artisanat français, Pagny-sur-Moselle.",
+    "logo": "logo-fulton.png",
+    "titre_encart": "Joey Martin Luthier",
+    "texte_encart": "Fulton, c'est la marque du luthier Joey Martin. Je suis endossé Fulton et j'ai ma guitare signature.",
+    "lien_site": "https://joeymartinluthier.fr/",
+    "videos": [
+      { "lien": "https://www.youtube.com/watch?v=1_ZWqxJX9F0", "titre": "Ma guitare signature", "tag": "Signature", "texte": "Ma propre Fulton signature, en vidéo." },
+      { "lien": "https://www.youtube.com/watch?v=DRwBsTeRQVY", "titre": "Fulton Achéron", "tag": "Démo", "texte": "Démo officielle — Joey Martin Luthier." }
+    ]
+  },
+
+  "tiktok": {
+    "description": "Riffs, tests express, covers et moments live.",
+    "videos": [
+      "https://www.tiktok.com/@nivekguitar/video/7717679113770683670",
+      "https://www.tiktok.com/@nivekguitar/video/7698031125930806550",
+      "https://www.tiktok.com/@nivekguitar/video/7696912773325901078",
+      "https://www.tiktok.com/@nivekguitar/video/7696778189372181782",
+      "https://www.tiktok.com/@nivekguitar/video/7621573055554374934"
+    ]
+  },
+
+  "reseaux": [
+    { "nom": "YouTube", "pseudo": "@nivekguitare", "lien": "https://www.youtube.com/@nivekguitare", "couleur": "#ff0000" },
+    { "nom": "TikTok", "pseudo": "@nivekguitar", "lien": "https://www.tiktok.com/@nivekguitar", "couleur": "#25f4ee" },
+    { "nom": "Instagram", "pseudo": "@nivek.guitar", "lien": "https://www.instagram.com/nivek.guitar/", "couleur": "#d62976" },
+    { "nom": "Facebook", "pseudo": "keich1", "lien": "https://www.facebook.com/keich1?locale=fr_FR", "couleur": "#1877f2" }
+  ],
+
+  "contact": {
+    "texte": "Écris-moi sur Instagram, Facebook ou TikTok."
+  }
+}
